@@ -6,7 +6,7 @@ The application provides both roles and permissions, Permissions can be assigned
 * `moderator` (Assigned by admin)
 * `member` (Assigned to all registered users)
 * `creator` (If a user makes a listing)
-* `player` (If a user makes a review or votes)
+* `player` (If a user makes a review)
 
 ## Permissions Available
 * `create vote` (member) (WIP)
