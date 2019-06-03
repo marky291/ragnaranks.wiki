@@ -9,6 +9,4 @@ The application provides both roles and permissions, Permissions can be assigned
 * `player` (If a user makes a review)
 
 ## Permissions Available
-* `create vote` (member) (WIP)
-* `create review` (member) (WIP)
-* `create report` (member) (WIP)
+* `moderate` (Access moderation tools)
