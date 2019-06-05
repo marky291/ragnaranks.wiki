@@ -14,4 +14,4 @@ All listing volatile information that is prone to rapid changes are pulled from 
 To assign ranks to a collection you can use `Listing::relations()->get()->provideRanking();`, this can be found inside `app\Listings\ListingCollection.php`.
 
 ## Interaction Observers
-Interactions on the platform are those that a user can manipulate a listing such as `vote`, `click`, `review`, we observer the `vote` and `click` interaction to allow incrementation of the `app('rankings')` 'votes_count/clicks_count` integer values.
+Interactions on the platform are those that a user can manipulate a listing such as `vote`, `click`, `review`, we observer the `vote` and `click` interaction to allow incrementation of the `app('rankings')` `votes_count/clicks_count` values in the cache while also using MYSql as a hard interaction copy.
