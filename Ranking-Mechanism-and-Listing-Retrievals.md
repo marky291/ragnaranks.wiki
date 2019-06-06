@@ -40,7 +40,7 @@ This code is currently tested at 200,000 and 300 listings at 94ms time, however 
 
 To use the data cached from the view table use `app('rankings')` which returns a `Illuminate\Support\Collection` which allows changes to the data in a fluid manner, the ranking entry can then load its relationship counterpart with `ranking->listing` allowing retrieval of top 10 servers etc..
 
-# Listing Collection
+## Listing Collection
 The `withRanking()` provides an interface for logic to exist and be applied to a retrieved collection, allowing logic to apply on partitions of the model rather than whole on each update, this works very similiar to how the ranking view table works, however it allows specific listing collections rather than whole. 
 
 ## Interaction Observers
