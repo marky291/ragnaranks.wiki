@@ -6,7 +6,7 @@ Changing the entries should be restricted as it would interfere with the operati
 1. `app/Listings/ListingConfiguration.php` (Modification of the fillable columns)
 2. `resources/js/components/FilteredListingSearch.vue` (Frontend dropdown search lists)
 3. `database/factories/ListingFactory.php` (Allows testing and fake data building)
-4. `database/migrations/2018_09_16_101736_create_server_table.php` (structure of columns on DB)
+4. `database/migrations/2018_09_16_101736_create_server_table.php` (DB structure)
 5. `tests/Unit/ListingConfigurationTest.php` (Tests consistency of the class)
 
 ## Retrievable model entries
