@@ -15,6 +15,9 @@ Modelling the configuration presents two problems, 1. speed, 2. searching, the s
 * drop_base_special_rate
 * drop_card_special_rate
 
+## Observers
+To provide faster speeds on querying and allow logic to only happen when needed we apply logic to the configuration events `updating` and `creating` allowing the rate title to be searched based on its base_exp, this observer can be found in `app/Observers/ConfigurationObserver.php`
+
 ## Changing the entries
 Changing the entries should be restricted as it would interfere with the operation of the platform, however for testing purposes and updates that may occur we must edit the following files.
 1. `app/Listings/ListingConfiguration.php` (Modification of the fillable columns)
